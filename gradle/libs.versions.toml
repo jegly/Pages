@@ -35,7 +35,7 @@ kotlinxDatetime = "0.8.0"
 kotlinxSerializationJson = "1.13.0"
 ksp = "2.3.14"
 room = "2.8.5"
-sqlcipher = "4.20.0"
+sqlcipher = "4.21.0"
 truth = "1.4.5"
 turbine = "1.2.1"
 
